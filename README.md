@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-11-27 20:43 UTC_
+_Last updated: 2026-11-28 19:35 UTC_
 
 ### 🔬 Latest AI Research
 **[Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](http://arxiv.org/abs/2611.34942v1)**  
 _End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter an..._
 
 ### 💻 Trending Tech
-1. **[Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)** (⬆️ 270)
-2. **[Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64)** (⬆️ 108)
-3. **[GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)** (⬆️ 45)
+1. **[Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)** (⬆️ 229)
+2. **[Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)** (⬆️ 718)
+3. **[Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)** (⬆️ 94)
 <!-- AUTO-UPDATE-END -->
