@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-11-29 05:51 UTC_
+_Last updated: 2026-11-29 19:58 UTC_
 
 ### 🔬 Latest AI Research
 **[Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](http://arxiv.org/abs/2611.34942v1)**  
 _End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter an..._
 
 ### 💻 Trending Tech
-1. **[Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)** (⬆️ 143)
-2. **[Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)** (⬆️ 64)
-3. **[PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)** (⬆️ 266)
+1. **[Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)** (⬆️ 199)
+2. **[TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)** (⬆️ 142)
+3. **[If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)** (⬆️ 139)
 <!-- AUTO-UPDATE-END -->
