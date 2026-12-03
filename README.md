@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-01 01:11 UTC_
+_Last updated: 2026-12-03 14:34 UTC_
 
 ### 🔬 Latest AI Research
-**[MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)**  
-_As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for..._
+**[EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](http://arxiv.org/abs/2612.04361v1)**  
+_Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking..._
 
 ### 💻 Trending Tech
-1. **[Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)** (⬆️ 252)
-2. **[Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)** (⬆️ 137)
-3. **[Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)** (⬆️ 106)
+1. **[Stop It. Just Stop It](https://www.science.org/content/blog-post/stop-it-just-stop-it)** (⬆️ 524)
+2. **[Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)** (⬆️ 258)
+3. **[All Software Sucks](https://harmful.cat-v.org/software/)** (⬆️ 48)
 <!-- AUTO-UPDATE-END -->
