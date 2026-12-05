@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-03 14:34 UTC_
+_Last updated: 2026-12-05 19:55 UTC_
 
 ### 🔬 Latest AI Research
-**[EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](http://arxiv.org/abs/2612.04361v1)**  
-_Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking..._
+**[Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)**  
+_AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore..._
 
 ### 💻 Trending Tech
-1. **[Stop It. Just Stop It](https://www.science.org/content/blog-post/stop-it-just-stop-it)** (⬆️ 524)
-2. **[Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)** (⬆️ 258)
-3. **[All Software Sucks](https://harmful.cat-v.org/software/)** (⬆️ 48)
+1. **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** (⬆️ 416)
+2. **[DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)** (⬆️ 36)
+3. **[OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)** (⬆️ 426)
 <!-- AUTO-UPDATE-END -->
