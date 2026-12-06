@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-05 19:55 UTC_
+_Last updated: 2026-12-06 19:54 UTC_
 
 ### 🔬 Latest AI Research
 **[Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)**  
 _AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore..._
 
 ### 💻 Trending Tech
-1. **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** (⬆️ 416)
-2. **[DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)** (⬆️ 36)
-3. **[OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)** (⬆️ 426)
+1. **[Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)** (⬆️ 569)
+2. **[Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)** (⬆️ 228)
+3. **[How fast can you break an elliptic curve?](https://ecdlp.live/)** (⬆️ 106)
 <!-- AUTO-UPDATE-END -->
