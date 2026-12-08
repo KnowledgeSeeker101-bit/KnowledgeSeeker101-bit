@@ -109,14 +109,13 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-06 19:54 UTC_
+_Last updated: 2026-12-08 01:22 UTC_
 
 ### 🔬 Latest AI Research
-**[Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)**  
-_AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore..._
+**[Predicting Final Model Behavior with Function Coordinates is Feasible](http://arxiv.org/abs/2612.07984v1)**  
+_Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l..._
 
 ### 💻 Trending Tech
-1. **[Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)** (⬆️ 569)
-2. **[Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)** (⬆️ 228)
-3. **[How fast can you break an elliptic curve?](https://ecdlp.live/)** (⬆️ 106)
+1. **[Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)** (⬆️ 357)
+2. **[21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)** (⬆️ 140)
 <!-- AUTO-UPDATE-END -->
