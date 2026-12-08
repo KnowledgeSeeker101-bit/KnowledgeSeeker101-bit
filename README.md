@@ -109,13 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-08 01:22 UTC_
+_Last updated: 2026-12-08 23:10 UTC_
 
 ### 🔬 Latest AI Research
-**[Predicting Final Model Behavior with Function Coordinates is Feasible](http://arxiv.org/abs/2612.07984v1)**  
-_Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l..._
+**[EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](http://arxiv.org/abs/2612.11716v1)**  
+_Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ..._
 
 ### 💻 Trending Tech
-1. **[Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)** (⬆️ 357)
-2. **[21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)** (⬆️ 140)
+1. **[After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)** (⬆️ 193)
+2. **[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)** (⬆️ 740)
+3. **[Vega](https://www.nianticspatial.com/blog/vega)** (⬆️ 223)
 <!-- AUTO-UPDATE-END -->
