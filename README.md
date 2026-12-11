@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-08 23:10 UTC_
+_Last updated: 2026-12-11 05:22 UTC_
 
 ### 🔬 Latest AI Research
-**[EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](http://arxiv.org/abs/2612.11716v1)**  
-_Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ..._
+**[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)**  
+_Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul..._
 
 ### 💻 Trending Tech
-1. **[After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)** (⬆️ 193)
-2. **[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)** (⬆️ 740)
-3. **[Vega](https://www.nianticspatial.com/blog/vega)** (⬆️ 223)
+1. **[GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)** (⬆️ 521)
+2. **[Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)** (⬆️ 284)
+3. **[Evangelion UI](https://www.ff.bio/ui/evangelion)** (⬆️ 466)
 <!-- AUTO-UPDATE-END -->
