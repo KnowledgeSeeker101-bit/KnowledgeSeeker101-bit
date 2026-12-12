@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-11 05:22 UTC_
+_Last updated: 2026-12-12 05:12 UTC_
 
 ### 🔬 Latest AI Research
 **[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)**  
 _Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul..._
 
 ### 💻 Trending Tech
-1. **[GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)** (⬆️ 521)
-2. **[Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)** (⬆️ 284)
-3. **[Evangelion UI](https://www.ff.bio/ui/evangelion)** (⬆️ 466)
+1. **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)** (⬆️ 1273)
+2. **[Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)** (⬆️ 198)
+3. **[Portable Markdown – A PDF Alternative](https://portablemarkdown.com)** (⬆️ 288)
 <!-- AUTO-UPDATE-END -->
