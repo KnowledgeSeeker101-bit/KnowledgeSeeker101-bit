@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-13 03:58 UTC_
+_Last updated: 2026-12-15 09:33 UTC_
 
 ### 🔬 Latest AI Research
-**[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)**  
-_Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul..._
+**[SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](http://arxiv.org/abs/2612.22962v1)**  
+_General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid con..._
 
 ### 💻 Trending Tech
-1. **[I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)** (⬆️ 368)
-2. **[OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)** (⬆️ 226)
-3. **[The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)** (⬆️ 505)
+1. **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)** (⬆️ 593)
+2. **[Skydive](https://openai.com/index/meet-skydive/)** (⬆️ 1399)
+3. **[Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)** (⬆️ 31)
 <!-- AUTO-UPDATE-END -->
