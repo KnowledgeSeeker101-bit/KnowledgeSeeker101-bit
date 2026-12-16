@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-15 09:33 UTC_
+_Last updated: 2026-12-16 05:36 UTC_
 
 ### 🔬 Latest AI Research
-**[SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](http://arxiv.org/abs/2612.22962v1)**  
-_General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid con..._
+**[ReSight: Agentic Tracking for Referring Video Object Segmentation](http://arxiv.org/abs/2612.25148v1)**  
+_Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i..._
 
 ### 💻 Trending Tech
-1. **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)** (⬆️ 593)
-2. **[Skydive](https://openai.com/index/meet-skydive/)** (⬆️ 1399)
-3. **[Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)** (⬆️ 31)
+1. **[Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)** (⬆️ 414)
+2. **[Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)** (⬆️ 1966)
+3. **[OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)** (⬆️ 722)
 <!-- AUTO-UPDATE-END -->
