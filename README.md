@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-16 05:36 UTC_
+_Last updated: 2026-12-16 20:49 UTC_
 
 ### 🔬 Latest AI Research
 **[ReSight: Agentic Tracking for Referring Video Object Segmentation](http://arxiv.org/abs/2612.25148v1)**  
 _Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i..._
 
 ### 💻 Trending Tech
-1. **[Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)** (⬆️ 414)
-2. **[Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)** (⬆️ 1966)
-3. **[OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)** (⬆️ 722)
+1. **[The End of Anna's Archive](https://annas-archive.gl/)** (⬆️ 941)
+2. **[Own Your Phone Initiative](https://www.ownyourphone.org/)** (⬆️ 65)
+3. **[Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)** (⬆️ 107)
 <!-- AUTO-UPDATE-END -->
