@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-16 20:49 UTC_
+_Last updated: 2026-12-17 17:41 UTC_
 
 ### 🔬 Latest AI Research
-**[ReSight: Agentic Tracking for Referring Video Object Segmentation](http://arxiv.org/abs/2612.25148v1)**  
-_Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i..._
+**[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](http://arxiv.org/abs/2612.27231v1)**  
+_The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ..._
 
 ### 💻 Trending Tech
-1. **[The End of Anna's Archive](https://annas-archive.gl/)** (⬆️ 941)
-2. **[Own Your Phone Initiative](https://www.ownyourphone.org/)** (⬆️ 65)
-3. **[Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)** (⬆️ 107)
+1. **[Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)** (⬆️ 667)
+2. **[OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)** (⬆️ 400)
+3. **[Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)** (⬆️ 199)
 <!-- AUTO-UPDATE-END -->
