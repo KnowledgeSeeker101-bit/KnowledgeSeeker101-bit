@@ -109,14 +109,13 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-19 16:35 UTC_
+_Last updated: 2026-12-20 16:54 UTC_
 
 ### 🔬 Latest AI Research
 **[Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)**  
 _Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s..._
 
 ### 💻 Trending Tech
-1. **[UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her)** (⬆️ 133)
-2. **[Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)** (⬆️ 26)
-3. **[Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)** (⬆️ 487)
+1. **[Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)** (⬆️ 900)
+2. **[TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)** (⬆️ 387)
 <!-- AUTO-UPDATE-END -->
