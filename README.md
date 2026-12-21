@@ -109,13 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-20 16:54 UTC_
+_Last updated: 2026-12-21 20:50 UTC_
 
 ### 🔬 Latest AI Research
-**[Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)**  
-_Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s..._
+**[CaRP: Confidence and Reliability in Parsing](http://arxiv.org/abs/2612.31361v1)**  
+_Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite th..._
 
 ### 💻 Trending Tech
-1. **[Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)** (⬆️ 900)
-2. **[TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)** (⬆️ 387)
+1. **[Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)** (⬆️ 444)
+2. **[Pi Roam](https://pi.dev/roam)** (⬆️ 486)
+3. **[Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)** (⬆️ 193)
 <!-- AUTO-UPDATE-END -->
