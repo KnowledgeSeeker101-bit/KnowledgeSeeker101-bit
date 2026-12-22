@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-21 20:50 UTC_
+_Last updated: 2026-12-22 18:48 UTC_
 
 ### 🔬 Latest AI Research
-**[CaRP: Confidence and Reliability in Parsing](http://arxiv.org/abs/2612.31361v1)**  
-_Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite th..._
+**[Atlas: Persistent Spatial Memory for Map-Grounded World Generation](http://arxiv.org/abs/2612.35528v1)**  
+_Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ..._
 
 ### 💻 Trending Tech
-1. **[Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)** (⬆️ 444)
-2. **[Pi Roam](https://pi.dev/roam)** (⬆️ 486)
-3. **[Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)** (⬆️ 193)
+1. **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)** (⬆️ 656)
+2. **[Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)** (⬆️ 111)
+3. **[Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764)** (⬆️ 363)
 <!-- AUTO-UPDATE-END -->
