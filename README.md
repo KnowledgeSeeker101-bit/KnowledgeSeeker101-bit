@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-22 18:48 UTC_
+_Last updated: 2026-12-23 18:42 UTC_
 
 ### 🔬 Latest AI Research
-**[Atlas: Persistent Spatial Memory for Map-Grounded World Generation](http://arxiv.org/abs/2612.35528v1)**  
-_Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ..._
+**[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1)**  
+_Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie..._
 
 ### 💻 Trending Tech
-1. **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)** (⬆️ 656)
-2. **[Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)** (⬆️ 111)
-3. **[Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764)** (⬆️ 363)
+1. **[Shellvetica](https://eieio.games/shellvetica/)** (⬆️ 296)
+2. **[Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)** (⬆️ 134)
+3. **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)** (⬆️ 33)
 <!-- AUTO-UPDATE-END -->
