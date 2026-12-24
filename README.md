@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-23 18:42 UTC_
+_Last updated: 2026-12-24 18:21 UTC_
 
 ### 🔬 Latest AI Research
-**[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1)**  
-_Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie..._
+**[Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](http://arxiv.org/abs/2612.39769v1)**  
+_Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu..._
 
 ### 💻 Trending Tech
-1. **[Shellvetica](https://eieio.games/shellvetica/)** (⬆️ 296)
-2. **[Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)** (⬆️ 134)
-3. **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)** (⬆️ 33)
+1. **[An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)** (⬆️ 222)
+2. **[The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)** (⬆️ 35)
+3. **[Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)** (⬆️ 356)
 <!-- AUTO-UPDATE-END -->
