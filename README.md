@@ -109,14 +109,13 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-25 18:22 UTC_
+_Last updated: 2026-12-26 17:23 UTC_
 
 ### 🔬 Latest AI Research
 **[WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)**  
 _Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con..._
 
 ### 💻 Trending Tech
-1. **[Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)** (⬆️ 332)
-2. **[Inference Cooperative is AI under users' control](https://docs.inference.coop/)** (⬆️ 104)
-3. **[The Grug Brained Developer (2022)](https://grugbrain.dev/)** (⬆️ 414)
+1. **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (⬆️ 132)
+2. **[Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)** (⬆️ 31)
 <!-- AUTO-UPDATE-END -->
