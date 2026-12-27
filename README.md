@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-27 12:50 UTC_
+_Last updated: 2026-12-27 17:49 UTC_
 
 ### 🔬 Latest AI Research
 **[WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)**  
 _Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con..._
 
 ### 💻 Trending Tech
-1. **[New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)** (⬆️ 102)
-2. **[Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)** (⬆️ 102)
-3. **[Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)** (⬆️ 167)
+1. **[Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)** (⬆️ 177)
+2. **[New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)** (⬆️ 381)
+3. **[Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)** (⬆️ 85)
 <!-- AUTO-UPDATE-END -->
