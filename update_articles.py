@@ -3,6 +3,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime
 from urllib.parse import quote_plus
 import re
+import time
 
 ARXIV_API = "http://export.arxiv.org/api/query"
 MAX_ARTICLES = 3
@@ -17,8 +18,18 @@ def fetch_arxiv():
         "sortOrder": "descending"
     }
     url = ARXIV_API + "?" + "&".join(f"{k}={quote_plus(str(v))}" for k,v in params.items())
-    resp = requests.get(url, headers={"User-Agent": "GitHub-Actions"}, timeout=10)
-    resp.raise_for_status()
+    # arXiv is often slow or answers "429 Too Many Requests", so try a few times
+    for attempt in range(3):
+        if attempt:
+            time.sleep(30 * attempt)
+        try:
+            resp = requests.get(url, headers={"User-Agent": "GitHub-Actions"}, timeout=30)
+            resp.raise_for_status()
+            break
+        except requests.RequestException as err:
+            print(f"arXiv attempt {attempt + 1} failed: {err}")
+    else:
+        return None
     
     root = ET.fromstring(resp.text)
     ns = {"atom": "http://www.w3.org/2005/Atom"}
@@ -75,6 +86,11 @@ _Last updated: {now}_
 
 """
     
+    # If arXiv is unavailable, keep the paper that is already in the README
+    old_paper = re.search(
+        r'### 🔬 Latest AI Research\n.*?(?=### 💻 Trending Tech|<!-- AUTO-UPDATE-END -->)',
+        content, flags=re.DOTALL)
+    
     # Add arXiv paper
     if arxiv_paper:
         new_section += f"""### 🔬 Latest AI Research
@@ -82,6 +98,9 @@ _Last updated: {now}_
 _{arxiv_paper['summary']}_
 
 """
+    elif old_paper:
+        print("arXiv unavailable, keeping the previous paper")
+        new_section += old_paper.group(0)
     
     # Add tech articles
     if tech_articles:
@@ -93,7 +112,8 @@ _{arxiv_paper['summary']}_
     
     # Replace section using markers
     pattern = r'<!-- AUTO-UPDATE-START -->.*?<!-- AUTO-UPDATE-END -->'
-    updated_content = re.sub(pattern, new_section, content, flags=re.DOTALL)
+    # The lambda stops backslashes in titles (LaTeX) from being read as regex escapes
+    updated_content = re.sub(pattern, lambda _: new_section, content, flags=re.DOTALL)
     
     # Write back
     with open("README.md", "w", encoding="utf-8") as f:
