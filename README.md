@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-28 22:00 UTC_
+_Last updated: 2026-12-29 06:05 UTC_
 
 ### 🔬 Latest AI Research
-**[WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)**  
-_Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con..._
+**[Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget](http://arxiv.org/abs/2612.44163v1)**  
+_In bfloat16 training, FlashAttention processes more tokens per second than PyTorch's Math backend, but Math's gradients can align more closely with a full-precision (FP32) reference. Even when FlashAt..._
 
 ### 💻 Trending Tech
-1. **[Time to DeClaude](https://de-claude.net/)** (⬆️ 392)
-2. **[Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)** (⬆️ 304)
-3. **[Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)** (⬆️ 241)
+1. **[rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)** (⬆️ 23)
+2. **[Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)** (⬆️ 300)
+3. **[NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)** (⬆️ 37)
 <!-- AUTO-UPDATE-END -->
