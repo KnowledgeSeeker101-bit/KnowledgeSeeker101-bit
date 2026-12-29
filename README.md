@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-29 06:05 UTC_
+_Last updated: 2026-12-29 19:39 UTC_
 
 ### 🔬 Latest AI Research
-**[Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget](http://arxiv.org/abs/2612.44163v1)**  
-_In bfloat16 training, FlashAttention processes more tokens per second than PyTorch's Math backend, but Math's gradients can align more closely with a full-precision (FP32) reference. Even when FlashAt..._
+**[Reelvolve: Recursively Self-Evolving Code-Video Agents](http://arxiv.org/abs/2612.45391v1)**  
+_Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of un..._
 
 ### 💻 Trending Tech
-1. **[rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)** (⬆️ 23)
-2. **[Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)** (⬆️ 300)
-3. **[NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)** (⬆️ 37)
+1. **[Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)** (⬆️ 1139)
+2. **[Europe's Electricity, Live](https://380kv.eu/)** (⬆️ 279)
+3. **[SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)** (⬆️ 24)
 <!-- AUTO-UPDATE-END -->
