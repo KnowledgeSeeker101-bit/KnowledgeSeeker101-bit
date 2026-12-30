@@ -109,14 +109,13 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-29 19:39 UTC_
+_Last updated: 2026-12-30 05:09 UTC_
 
 ### 🔬 Latest AI Research
-**[Reelvolve: Recursively Self-Evolving Code-Video Agents](http://arxiv.org/abs/2612.45391v1)**  
-_Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of un..._
+**[Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1)**  
+_Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi..._
 
 ### 💻 Trending Tech
-1. **[Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)** (⬆️ 1139)
-2. **[Europe's Electricity, Live](https://380kv.eu/)** (⬆️ 279)
-3. **[SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)** (⬆️ 24)
+1. **[A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)** (⬆️ 904)
+2. **[I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/)** (⬆️ 35)
 <!-- AUTO-UPDATE-END -->
