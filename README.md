@@ -109,13 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-30 05:09 UTC_
+_Last updated: 2026-12-30 23:29 UTC_
 
 ### 🔬 Latest AI Research
 **[Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1)**  
 _Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi..._
 
 ### 💻 Trending Tech
-1. **[A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)** (⬆️ 904)
-2. **[I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/)** (⬆️ 35)
+1. **[NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)** (⬆️ 89)
+2. **[Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)** (⬆️ 816)
+3. **[How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)** (⬆️ 626)
 <!-- AUTO-UPDATE-END -->
