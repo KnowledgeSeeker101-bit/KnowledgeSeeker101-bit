@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-31 05:15 UTC_
+_Last updated: 2026-12-31 19:33 UTC_
 
 ### 🔬 Latest AI Research
-**[Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1)**  
-_Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi..._
+**[AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)**  
+_Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory d..._
 
 ### 💻 Trending Tech
-1. **[NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)** (⬆️ 448)
-2. **[Request Your Claude Data](https://declauding.org/)** (⬆️ 27)
-3. **[Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)** (⬆️ 1026)
+1. **[Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)** (⬆️ 1296)
+2. **[ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)** (⬆️ 1008)
+3. **[Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)** (⬆️ 321)
 <!-- AUTO-UPDATE-END -->
