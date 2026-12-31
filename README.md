@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-30 23:29 UTC_
+_Last updated: 2026-12-31 05:15 UTC_
 
 ### 🔬 Latest AI Research
 **[Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1)**  
 _Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi..._
 
 ### 💻 Trending Tech
-1. **[NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)** (⬆️ 89)
-2. **[Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)** (⬆️ 816)
-3. **[How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)** (⬆️ 626)
+1. **[NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)** (⬆️ 448)
+2. **[Request Your Claude Data](https://declauding.org/)** (⬆️ 27)
+3. **[Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)** (⬆️ 1026)
 <!-- AUTO-UPDATE-END -->
