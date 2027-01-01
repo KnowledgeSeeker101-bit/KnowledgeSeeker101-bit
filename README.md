@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2026-12-31 19:33 UTC_
+_Last updated: 2027-01-01 05:37 UTC_
 
 ### 🔬 Latest AI Research
-**[AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)**  
-_Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory d..._
+**[Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)**  
+_Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet..._
 
 ### 💻 Trending Tech
-1. **[Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)** (⬆️ 1296)
-2. **[ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)** (⬆️ 1008)
-3. **[Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)** (⬆️ 321)
+1. **[River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)** (⬆️ 721)
+2. **[The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)** (⬆️ 116)
+3. **[The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)** (⬆️ 21)
 <!-- AUTO-UPDATE-END -->
