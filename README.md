@@ -109,14 +109,14 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2027-01-01 05:37 UTC_
+_Last updated: 2027-01-01 19:29 UTC_
 
 ### 🔬 Latest AI Research
 **[Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)**  
 _Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet..._
 
 ### 💻 Trending Tech
-1. **[River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)** (⬆️ 721)
-2. **[The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)** (⬆️ 116)
-3. **[The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)** (⬆️ 21)
+1. **[TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)** (⬆️ 270)
+2. **[OoOpsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)** (⬆️ 91)
+3. **[localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)** (⬆️ 674)
 <!-- AUTO-UPDATE-END -->
