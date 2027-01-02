@@ -109,14 +109,13 @@ I build **AI for people and languages often overlooked by the global AI ecosyste
 <!-- AUTO-UPDATE-START -->
 # 📰 Latest AI & Tech Articles
 
-_Last updated: 2027-01-01 19:29 UTC_
+_Last updated: 2027-01-02 05:01 UTC_
 
 ### 🔬 Latest AI Research
 **[Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)**  
 _Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet..._
 
 ### 💻 Trending Tech
-1. **[TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)** (⬆️ 270)
-2. **[OoOpsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)** (⬆️ 91)
-3. **[localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)** (⬆️ 674)
+1. **[Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)** (⬆️ 203)
+2. **[2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)** (⬆️ 118)
 <!-- AUTO-UPDATE-END -->
